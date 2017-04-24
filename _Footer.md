@@ -47,3 +47,9 @@
     * 关于我们
     * 加入我们
   * 404
+
+    |      | 注册手机号 | passwrod |  昵称  |
+    | ---- | -------- | -----    | :----: |
+    | 必填  | true    | true      |   true |
+    | 类型  | string  |  string  |  string |
+    | 唯一  | true    | true     |  true   |
